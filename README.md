@@ -75,6 +75,8 @@ Una subred es un grupo de IPs que comparten la misma "zona". La máscara /24 sig
 
 ![La DB solo es alcanzable desde la subnet pública — nunca directamente desde internet.](assets/VPC.png) 
 
+---
+
 ## Conexión con Desarrollo + debugging
 
 ![conexión con desarrollo + debugging](assets/CDD.png)
